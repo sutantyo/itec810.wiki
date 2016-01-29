@@ -6,4 +6,12 @@ in an MVC pattern, with the following structure:
 
     root folder (itec810)
     |-- application
-    |   |--
+    |   |-- Bootstrap.php
+    |   |-- controllers
+    |   |-- models
+    |   |-- views
+    |   |-- configs
+    |-- public
+    |   |-- .htaccess
+    |   |-- index.php
+    |-- library
