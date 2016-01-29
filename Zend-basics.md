@@ -15,3 +15,9 @@ in an MVC pattern, with the following structure:
     |   |-- .htaccess
     |   |-- index.php
     |-- library
+    |-- tests
+
+The structure above is incomplete, as there are other folders which I did not list, but it should suffice
+since we will only be making minor changes (for now). 
+
+``Bootstrap.php`` defines what resources and components to intialise --- note that this is ``/application/Bootstrap.php/''
