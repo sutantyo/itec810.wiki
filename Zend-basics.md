@@ -21,9 +21,12 @@ The structure above is incomplete, as there are other folders which I did not li
 since we will only be making minor changes (for now). 
 
 Zend framework should already been included in the project in ``/etc/php.ini``, which should have the line
+    
     include_path = ".:/var/www/zend/library"
-If you cannot find ``php.ini``, you can use the command ``php -i | grep "Loaded Configuration File"`` to 
-locate it. 
+
+If you cannot find ``php.ini``, to locate it you can use the command 
+
+    ``php -i | grep "Loaded Configuration File"`` 
 
 ``Bootstrap.php`` defines what resources and components to initialise --- note that this is ``/application/Bootstrap.php/``, not ``/bootstrap.php``, which is the file used by [Vagrant](https://www.vagrantup.com/) to set up a local VM server (which will probably be removed once the code hits the live server).
 
