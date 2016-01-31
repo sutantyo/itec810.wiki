@@ -1,10 +1,10 @@
-Here is a short tutorial on how Zend Frameworks work, based on its use in this project. For a more thorough guide, you can get started with [the quick-start guide here](http://framework.zend.com/manual/1.11/en/learning.quickstart.html). Note that the project uses Zend 1.11, or Zend Framework 1, as opposed to the newer Zend Framework 2 which is considerably different. Therefore when we use the term Zend below, we specifically refer to Zend Framework 1.11.
+Here is a short tutorial on how Zend Frameworks work, based on its use in this project. For a more thorough guide, [you can start by reading the quick-start guide here](http://framework.zend.com/manual/1.11/en/learning.quickstart.html). Note that the project uses Zend Framework 1 (version 1.11), as opposed to the newer Zend Framework 2 which is considerably different. 
 
 Zend has many loosely-coupled components that can be used independently of each other,
-with Zend_Controller possibly being the most commonly used component. The codes in ZF1 are organised
-in an MVC pattern, with the following structure
+with Zend_Controller possibly being the most commonly used component. The codes in Zend are organised
+in an MVC pattern with the following structure:
 
-    root (itec810)
+    project root folder itec810)
     |-- application
     |   |-- Bootstrap.php
     |   |-- controllers
@@ -18,9 +18,9 @@ in an MVC pattern, with the following structure
     |-- tests
 
 The structure above is incomplete, as there are other folders which I did not list, but it should suffice
-since we will only be making minor changes (for now). 
+since we are not going into too much depth. 
 
-Zend framework should already been included in the project in ``/etc/php.ini``, which should have the line
+Zend framework should already been installed, and included in the project in ``/etc/php.ini``, with the line
     
     include_path = ".:/var/www/zend/library"
 
