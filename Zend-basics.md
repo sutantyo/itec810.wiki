@@ -1,6 +1,6 @@
-Here is a very brief summary of Zend Framework ver 1.12 which can hopefully be of help
+Here is a short tutorial on how Zend Frameworks work, based on its use in this project. For a more thorough guide, you can get started with [the quick-start guide here](http://framework.zend.com/manual/1.11/en/learning.quickstart.html). Note that the project uses Zend 1.11, or Zend Framework 1, as opposed to the newer Zend Framework 2 which is considerably different. Therefore when we use the term Zend below, we specifically refer to Zend Framework 1.11.
 
-The Zend Framework (ZF1) has many loosely-coupled components that can be used independently of each other,
+Zend has many loosely-coupled components that can be used independently of each other,
 with Zend_Controller possibly being the most commonly used component. The codes in ZF1 are organised
 in an MVC pattern, with the following structure
 
