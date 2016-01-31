@@ -41,7 +41,10 @@ a ``manageAction()`` function which is called when a user click on this link.
 The two basic controllers are the IndexController, which serves as the home page of the site, and ErrorController, which handles error messages. 
 
 Views are written in plain PHP scripts. These scripts are found in ``application/views/scripts``, 
-arranged in folders according to the controller. 4
+arranged in folders based on the controller responsible for the view. The ``index`` folder for example
+contains ``index.phtml`` which has the welcoming message. You should note that the view scripts
+are not complete pages, but are instead fragments which can be injected to a master layout. 
+The master layout itself can be found in ``application/layouts/scripts/layout.phtml``.
 
-
+The 
 
