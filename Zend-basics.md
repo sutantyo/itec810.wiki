@@ -1,4 +1,4 @@
-Here is a brief tutorial on Zend Framework based on how it is used in this project. For a more general tutorial on Zend Framework, (read the quick-start guide here)[http://framework.zend.com/manual/1.12/en/learning.quickstart.html].
+Here is a brief tutorial on Zend Framework based on how it is used in this project. For a more general tutorial on Zend Framework, [read the quick-start guide here](http://framework.zend.com/manual/1.12/en/learning.quickstart.html).
 
 The Zend Framework (ZF1) has many loosely-coupled components that can be used independently of each other,
 with Zend_Controller possibly being the most commonly used component. The codes in ZF1 are organised
