@@ -1,4 +1,4 @@
-Here is a short tutorial on how Zend Frameworks work, based on its use in this project. For a more thorough guide, [you can start by reading the quick-start guide here](http://framework.zend.com/manual/1.11/en/learning.quickstart.html). Note that the project uses Zend Framework 1 (version 1.11), as opposed to the newer Zend Framework 2 which is considerably different. 
+Here is a short tutorial on how Zend Frameworks work, based on its use in this project. For a more thorough guide, [you can start by reading the quick-start guide here](http://framework.zend.com/manual/1.11/en/learning.quickstart.html). Note that the project uses Zend Framework 1 (version 1.11.12 to be exact), as opposed to the newer Zend Framework 2 which is considerably different. 
 
 Zend has many loosely-coupled components that can be used independently of each other,
 with Zend_Controller possibly being the most commonly used component. The codes in Zend are organised
