@@ -46,5 +46,18 @@ contains ``index.phtml`` which has the welcoming message. You should note that t
 are not complete pages, but are instead fragments which can be injected to a master layout. 
 The master layout itself can be found in ``application/layouts/scripts/layout.phtml``.
 
-The 
+The most interesting part of this file is the second column of the content area:
+    
+    <div id="column-2">
+	<?php
+	    if( isset($this->msg) ) {
+		echo "<div class='warning'>" . $this->msg . "</div>\n";
+	    }
+	?>
+	<h1><?php echo $this->title; ?></h1>
+	<?php
+	    echo $this->layout()->content;
+	?>
+	<div style='height:30px'></div>
+    </div>
 
