@@ -1,6 +1,6 @@
 Local 
 
-1. In the folder ``application/configs/``, rename ``application.example.ini`` to ``application.ini`` and ``general.example.php`` to ``general.php``. 
+1. In the folder ``application/configs/``, rename ``application.example.ini`` to ``application.ini`` and ``general.example.php`` to ``general.php``. You may want to change the db requirement under testing to quiz_db from quiz_db_test
 2. Edited ``Vagrantfile``; from precise32 to hashicorp/precise32
 3. Added /library/Zend folder (directly inside itec810/library/zend
 
