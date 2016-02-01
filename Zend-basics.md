@@ -77,5 +77,16 @@ It is also possible to bypass the layout, and this is apparent in the action ``t
 
 ## Scripts
 
-In the project, I did not see any special helpers for ajax scripts and the likes. The scripts and other assets (css and images) are stored in the folder ``public`` which is open to anyone. Scripts are inserted into a phtml file using the ``<script>`` tag, as per usual. 
+The scripts and other assets (css and images) are stored in the folder ``public`` which is open to anyone. Scripts are inserted into a phtml file using the ``<script>`` tag, as per usual. The project uses jQuery.
+
+An example of an AJAX call can be seen in ``public/js/editor.js``, where a POST request is made to 
+``/question-template-editor/ajax``, i.e. the ``ajaxAction()`` function in QuestionTemplateEditor controller. 
+
+```php
+    function ajaxAction(){
+	$ajax = new Ajax_TemplateEditorProcessor();
+	$res = $ajax->process($this->getRequest()->getPost());
+	$this->_helper->json($res);
+    }
+```
 
