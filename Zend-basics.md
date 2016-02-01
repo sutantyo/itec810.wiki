@@ -69,3 +69,8 @@ assigns variables to it). For example, in IndexController.php, the function ``in
 therefore invoking ``$this->title`` inside layout.phtml gives the string title as above. 
 Then the line ``$this->layout()->content;`` gives the contents of the view script, which in this case is the
 file ``views/scripts/index/index.phtml``.
+
+## Scripts
+
+In the project, I did not see any special helpers for ajax scripts and the likes. The scripts and other assets (css and images) are stored in the folder ``public`` which is open to anyone. Scripts are inserted into a phtml file using the <script> tag, as per usual. 
+
