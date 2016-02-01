@@ -61,3 +61,11 @@ The most interesting part of this file is the second column of the content area:
 	<div style='height:30px'></div>
     </div>
 ```
+In the above script, ``$this`` refers to an instance of Zend_View that is created by the controller (which also
+assigns variables to it). For example, in IndexController.php, the function ``indexAction()`` has the line
+```php
+    $this->view->title = "Welcome to the Randomised Quiz System (RQS)";
+```
+therefore invoking ``$this->title`` inside layout.phtml gives the string title as above. 
+Then ``$this->layout()->content;`` gives the contents of the view script, 
+i.e. ``views/scripts/index/index.phtml`` in this case.
