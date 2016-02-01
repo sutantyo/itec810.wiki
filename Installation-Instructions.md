@@ -2,3 +2,18 @@ Local
 
 1. In the folder ``application/configs/``, rename ``application.example.ini`` to ``application.ini`` and ``general.example.php`` to ``general.php``. 
 2. Edited ``Vagrantfile``; from precise32 to hashicorp/precise32
+3. Added /library/Zend folder (directly inside itec810/library/zend
+
+4. The error log is in  /var/log/apache2
+
+create debuglog.txt in /vagrant/library/My, with 777
+
+
+5. test log in is foo/foo
+
+6. mysql password for root is 'secret', run the two scripts that is inside the db directory, 000.sql, and 001.sql
+
+mysql -uroot -p < 000.sql
+mysql quiz_db -p < 001.sql
+
+
