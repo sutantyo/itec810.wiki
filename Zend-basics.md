@@ -84,9 +84,9 @@ An example of an AJAX call can be seen in ``public/js/editor.js``, where a POST 
 
 ```php
 function ajaxAction(){
-    $ajax = new Ajax_TemplateEditorProcessor();
-        $res = $ajax->process($this->getRequest()->getPost());
-        $this->_helper->json($res);
-    }
+  $ajax = new Ajax_TemplateEditorProcessor();
+  $res = $ajax->process($this->getRequest()->getPost());
+  $this->_helper->json($res);
+}
 ```
-
+``Ajax_TemplateEditorProcessor`` is a class defined in ``application/Ajax/TemplateEditorProcessor.php``. Zend seems to have a loader feature that allows automatic namespacing, although I have not read this in depth [(you can read about it here)](http://framework.zend.com/manual/1.12/en/zend.loader.autoloader.html).
