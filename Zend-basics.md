@@ -67,5 +67,5 @@ assigns variables to it). For example, in IndexController.php, the function ``in
     $this->view->title = "Welcome to the Randomised Quiz System (RQS)";
 ```
 therefore invoking ``$this->title`` inside layout.phtml gives the string title as above. 
-Then ``$this->layout()->content;`` gives the contents of the view script, 
-i.e. ``views/scripts/index/index.phtml`` in this case.
+Then ``$this->layout()->content;`` gives the contents of the view script, which in this case is the
+file ``views/scripts/index/index.phtml``.
