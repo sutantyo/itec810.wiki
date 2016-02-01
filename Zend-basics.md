@@ -83,8 +83,8 @@ An example of an AJAX call can be seen in ``public/js/editor.js``, where a POST 
 ``/question-template-editor/ajax``, i.e. the ``ajaxAction()`` function in QuestionTemplateEditor controller. 
 
 ```php
-    function ajaxAction(){
-        $ajax = new Ajax_TemplateEditorProcessor();
+function ajaxAction(){
+    $ajax = new Ajax_TemplateEditorProcessor();
         $res = $ajax->process($this->getRequest()->getPost());
         $this->_helper->json($res);
     }
