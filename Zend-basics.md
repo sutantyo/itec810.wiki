@@ -72,5 +72,5 @@ file ``views/scripts/index/index.phtml``.
 
 ## Scripts
 
-In the project, I did not see any special helpers for ajax scripts and the likes. The scripts and other assets (css and images) are stored in the folder ``public`` which is open to anyone. Scripts are inserted into a phtml file using the <script> tag, as per usual. 
+In the project, I did not see any special helpers for ajax scripts and the likes. The scripts and other assets (css and images) are stored in the folder ``public`` which is open to anyone. Scripts are inserted into a phtml file using the ``<script>`` tag, as per usual. 
 
