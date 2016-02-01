@@ -47,7 +47,7 @@ are not complete pages, but are instead fragments which can be injected to a mas
 The master layout itself can be found in ``application/layouts/scripts/layout.phtml``.
 
 The most interesting part of this file is the second column of the content area:
-    
+```php    
     <div id="column-2">
 	<?php
 	    if( isset($this->msg) ) {
@@ -60,4 +60,4 @@ The most interesting part of this file is the second column of the content area:
 	?>
 	<div style='height:30px'></div>
     </div>
-
+```
