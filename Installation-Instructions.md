@@ -17,3 +17,10 @@ mysql -uroot -p < 000.sql
 mysql quiz_db -p < 001.sql
 
 
+Server:
+
+1. git clone into iq folder, 
+2. create /var/www/iq/application/configs/ folder and put application.ini and general.php inside this folder (use the live version)
+3. create /var/www/iq/tmp and give it 777 permission
+4. replace /var/www/iq/application/models/Auth/ActiveDirectory.php with the live version
+5. create /var/www/iq/library/My/debuglog.txt with 777 permission
