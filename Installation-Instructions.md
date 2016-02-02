@@ -24,3 +24,4 @@ Server:
 3. create /var/www/iq/tmp and give it 777 permission
 4. replace /var/www/iq/application/models/Auth/ActiveDirectory.php with the live version
 5. create /var/www/iq/library/My/debuglog.txt with 777 permission
+6. give 777 permission /var/www/iq/xml/questions and all the files in it
