@@ -11,6 +11,7 @@ class ExampleProgram { //HIDE
   }
 } //HIDE
 ```
+
 3. rand(low,high): gives a value in the range [low, high]
 4. randset(array(item1,item2...)) gives a random item from the set
 5. An existing variable can be accessed is subsequent substitutions by surrounding it with %. For example, s1 can be accessed by including %s1%.
