@@ -28,5 +28,5 @@ else {
 }
 ```
 7. randset can be used to randomize variables AND operators. Some examples,
-* ``s1 = randset(array(“true′′,“false′′),s3 = randset(array(”!!”,”!”,”!!!”)),val =′ s3′ ′s1′``.
-* ``s1=rand(1,10),s2=rand(1,5),double val = ’s1’.’s2’;``
+* ``s1 = randset(array("true","false"),s3 = randset(array("!!","!","!!!")),val =′s3′′s1′``.
+* ``s1=rand(1,10), s2=rand(1,5), double val = ′s1′.′s2′;``
