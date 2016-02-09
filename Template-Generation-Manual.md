@@ -14,6 +14,7 @@ class ExampleProgram { //HIDE
 4. randset(array(item1,item2...)) gives a random item from the set
 5. An existing variable can be accessed is subsequent substitutions by surrounding it with %. For example, s1 can be accessed by including %s1%.
 6. Selection from existing variables can be done in the following way, in which s5 is either s4 − 1, or s4 or s4 + 1 with equal probablities. One can manipulate the probablities, and therefore distribution, using appropriate conditions.
+
 ```php
 //Equal chance of any condition happenning
 $decidor=rand(0,2); 
@@ -27,6 +28,8 @@ else {
   return %s4% - 1; 
 }
 ```
+
 7. randset can be used to randomize variables AND operators. Some examples,
+
 * ``s1 = randset(array("true","false"),s3 = randset(array("!!","!","!!!")),val =′s3′′s1′``.
 * ``s1=rand(1,10), s2=rand(1,5), double val = ′s1′.′s2′;``
