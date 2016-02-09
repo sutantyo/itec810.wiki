@@ -12,10 +12,10 @@ class ExampleProgram { //HIDE
 } //HIDE
 ```
 
-3. rand(low,high): gives a value in the range [low, high]
-4. randset(array(item1,item2...)) gives a random item from the set
-5. An existing variable can be accessed is subsequent substitutions by surrounding it with %. For example, s1 can be accessed by including %s1%.
-6. Selection from existing variables can be done in the following way, in which s5 is either s4 − 1, or s4 or s4 + 1 with equal probablities. One can manipulate the probablities, and therefore distribution, using appropriate conditions.
+3. ``rand(low,high)``: gives a value in the range [low, high]
+4. ``randset(array(item1,item2...))``: gives a random item from the set
+5. An existing variable can be accessed is subsequent substitutions by surrounding it with ``%``. For example, s1 can be accessed by including ``%s1%``.
+6. Selection from existing variables can be done in the following way, in which ``s5`` is either ``s4 − 1``, or ``s4`` or ``s4 + 1`` with equal probablities. One can manipulate the probablities, and therefore distribution, using appropriate conditions.
 
 ```php
 //Equal chance of any condition happenning
