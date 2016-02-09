@@ -1,4 +1,5 @@
 This document describes the components for generating a question template in the randomized quiz generator.
+
 1.  Any statement of the code that should NOT be displayed can be hidden by putting a ``//HIDE`` comment at the end of the statement.
 2. General structure of question is as follows where the questions is What is the value of result when the following code is executed,
 
