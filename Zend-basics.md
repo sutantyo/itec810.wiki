@@ -20,7 +20,11 @@ in an MVC pattern with the following structure:
 The structure above is incomplete, as there are other folders which I did not list, but it should suffice
 since we are not going into too much depth. 
 
-Zend framework should already been installed, and included in the project in ``/etc/php.ini``, with the line
+## Installation
+
+I have included the Zend library in the repository in ``/library/Zend``. It is about 31 MB in size, but then this saves you time from having to look for it, and I figured it would have been faster to just delete the folder if it's not needed.
+
+On both the test and production servers, Zend framework should already been installed and included by php globally via the file ``/etc/php.ini``, with the line
     
     include_path = ".:/var/www/zend/library"
 
@@ -30,7 +34,16 @@ If you cannot find ``php.ini``, to locate it you can use the command
 
 ``Bootstrap.php`` defines what resources and components to initialise --- note that this is ``application/Bootstrap.php/``, not ``bootstrap.php`` in the project root folder, which is the file used by [Vagrant](https://www.vagrantup.com/) to set up a local VM server (and will probably be removed once the code hits the live server).
 
-The other important files are ``application.ini`` and ``general.php``, both in ``application/config`` directory, which we will discuss [WHERE???](???)
+The other important files are ``application.ini`` and ``general.php``, both in ``application/config`` directory. In ``application.ini``, you will find that several environments are defined, namely production, 
+staging, testing, and development. The syntax ``[development : production]`` means that every settings under
+production is also used (unless replaced) when in development environment. 
+
+To set what environment you are working on, you need to modify ``index.php``, specifically
+```php
+defined('APPLICATION_ENV')
+    || define('APPLICATION_ENV', (getenv('APPLICATION_ENV') ? getenv('APPLICATION_ENV') : 'development'));
+```
+from ``'development'`` to either ``'testing'`` or ``'production'``.
 
 ## Controllers and Views
 
