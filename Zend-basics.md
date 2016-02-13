@@ -53,7 +53,8 @@ a ``manageAction()`` function which is called when a user click on this link.
 
 The two basic controllers are the IndexController, which serves as the home page of the site, and ErrorController, which handles error messages. 
 
-Views are written in plain PHP scripts. These scripts are found in ``application/views/scripts``, 
+Views are written in plain PHP scripts, with extension phtml. 
+These scripts are found in ``application/views/scripts``, 
 arranged in folders based on the controller responsible for the view. The ``index`` folder for example
 contains ``index.phtml`` which has the welcoming message. You should note that the view scripts
 are not complete pages, but are instead fragments which can be injected to a master layout. 
@@ -88,7 +89,7 @@ It is also possible to bypass the layout, and this is apparent in the action ``t
     $this->_helper->layout->disableLayout();
 ```
 
-## Scripts
+## Javascripts
 
 The scripts and other assets (css and images) are stored in the folder ``public`` which is open to anyone. Scripts are inserted into a phtml file using the ``<script>`` tag, as per usual. The project uses jQuery.
 
