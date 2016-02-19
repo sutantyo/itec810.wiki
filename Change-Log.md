@@ -7,7 +7,7 @@ http://kunststube.net/isset/
 
 ***
 
-##19/02/2016 - Fixing sequence dependency
+####19/02/2016 - Fixing sequence dependency
 
 **Issue**: Student needs to finish AND pass a quiz before they can attempt the next
 quiz in the sequence. At the moment, finishing a quiz with a zero score will allow
