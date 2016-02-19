@@ -105,3 +105,8 @@ function hasPendingPrerequisite($username){
   return true;
 }
 ```
+and to be consistent, I also modified the if statement in
+``available.phtml`` to
+```php
+if($vHighest->hasPassedQuiz()){...}
+```
